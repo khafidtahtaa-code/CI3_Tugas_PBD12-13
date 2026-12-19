@@ -1,0 +1,5 @@
+﻿application/cache/*
+!application/cache/.htaccess
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
